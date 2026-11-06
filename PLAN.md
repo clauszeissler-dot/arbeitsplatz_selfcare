@@ -306,7 +306,7 @@ Zweck: [ZIEL.md](ZIEL.md) · Vollständige Anforderungen: [AENDERUNGEN.md](AENDE
 
 ## Nächster konkreter Schritt
 
-Claus sieht das neue Cockpit (Build fc1db62, installiert 2026-11-03) und bestätigt A-031 bis A-034 sowie die Schwellen (33 % Wechsel, Rot unter 10 %, Augenpausen ≥ 50 %, konsequent ≥ 80 %); danach Status „geprüft“. Danach weiter: Autostart „Beim Anmelden starten“ wieder einschalten (A-026), Klangabnahme (A-010), Granularität der Tagesprotokolle (A-029), A-005 sichtbar bestätigen. Nur auf Auftrag: Push/PR der Branch, Apple-Secrets, Release 0.3.0 und Live-Update-Test (A-030).
+Stand 2026-11-06: `main` enthält alles bis A-037 (PR #16, 9910233). Installiert ist Build 5ab4e86. Als Nächstes bestätigt Claus im Alltag die Pausenregeln (A-035, A-036) und die Haltungspillen (A-037) sowie das Cockpit A-031 bis A-034. Danach Status „geprüft“. Weiter: Autostart wieder einschalten (A-026), Klangabnahme (A-010), Granularität der Tagesprotokolle (A-029), A-005 sichtbar bestätigen. Nur auf Auftrag: Apple-Secrets, Release 0.3.0 und Live-Update-Test (A-030).
 ## Abschlussprüfung
 
 - [x] Sichtbares Ergebnis am vereinbarten Zielort nachgewiesen.

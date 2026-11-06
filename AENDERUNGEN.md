@@ -130,3 +130,13 @@ A-019 mit transparenter Teilabdeckung geprüft: vollständige statische Quellpr�
 ## Nachtrag 2026-11-06
 
 - A-035: Claus bestätigt die Schwelle von 25 min. Seinen Auftrag „Vorschlag mit der Meeting-Regel übernehmen“ setze ich als Hinweissperre von 60 s nach dem Ende einer Leerlaufpause um.
+
+## Abschlussabgleich 2026-11-06 (Tagesende)
+
+- Abgeglichene IDs: A-005, A-010, A-026, A-029 bis A-037.
+- A-035: umgesetzt und am Zielort installiert (Build 5ab4e86). Toleranz ab 25 min, 60 s Ruhe nach Pausenende, kein Hinweis auf die lange Pause direkt nach einer kurzen Pause. Nicht geprüft: Claus muss es im Alltag bestätigen.
+- A-036: umgesetzt und installiert, zusammengeführte Pausen live belegt. Nicht geprüft: Sichtbestätigung fehlt.
+- A-037: umgesetzt und installiert, Ego Lite nur in der Vorschau. Nicht geprüft: Sichtbestätigung in der installierten App fehlt.
+- A-030: Push und PR sind erledigt. PR #16 ist seit 2026-11-06 als 9910233 in `main` (CI grün). Offen: Release 0.3.0 und Live-Update-Test.
+- A-005, A-010, A-026, A-029, A-031 bis A-034: unverändert offen, Gründe stehen im Plan.
+- Neue Wünsche seit dem letzten Abgleich vollständig erfasst: ja (Push und Merge auf Auftrag ohne neue A-ID, als Teil von A-030).

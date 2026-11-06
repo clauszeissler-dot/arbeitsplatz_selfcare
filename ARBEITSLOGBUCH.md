@@ -373,3 +373,9 @@ Ziel: [ZIEL.md](ZIEL.md) · Anforderungen: [AENDERUNGEN.md](AENDERUNGEN.md) · A
 Erneuter Auftrag gegen vorhandene Umsetzung abgeglichen: keine zusätzliche Codeänderung erforderlich. Prozess läuft aus `/Applications/Lotse.app`; installiertes Binary byteidentisch zum Bundle vom 15:19. Der gelesene Tageszustand enthält die 26:32-min-Pause als angerechnete Pause; `last_long_break_end` entspricht ihrem Ende um 13:12:16. Einstellungen weiterhin 30 min, Anrechnung ab 25 min. Keine Tagesdaten geändert.
 
 Frische Nachweise: 53 Core-Tests und 32 UI-Tests grün. Ego Lite TaskSpace 20: Vorschau zeigt „Lange Pause: noch 21 min“, vier Haltungspillen als Buttons, keine `.seg`-Auswahl, passende `posture_<id>`-Aktionen und `aria-pressed`. Vorschau ist kein nativer Klicktest; reale Haltungsdaten bewusst nicht verändert. Vorhandene Installationsbelege und Regressionstests wiederverwendet. E-035 bis E-037 gelten unverändert; Alltagsbestätigung bleibt offen. Kein Build, keine Neuinstallation, kein Push nötig.
+
+## 2026-11-06 – Push, Merge und Tagesabschluss
+
+- Auf Auftrag von Claus: Branch `claude/20261030-laufzeit-tagesende` gepusht und PR #16 angelegt. CI „Kernlogik und Security“ grün (2 min 36 s), „Mac-App bauen (unsigniert)“ grün (12 min 42 s). Squash-Merge 9910233 in `main`, lokaler Inhalt identisch zu `main`.
+- IDs: A-030 (Push/PR erledigt), A-035 bis A-037 umgesetzt, aber nicht geprüft.
+- Tagesabschluss auf dem Branch `claude/20261106-tagesabschluss` mit Handoff `docs/handoffs/20261106_01_lotse-pausen-haltung-merge.md`.
